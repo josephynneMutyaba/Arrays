@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main (){
+int arr[3]={2,3,5};
+int height[0]=2
+int height[1]=3
+printf("The first value of height is %d\n",arr[0]);
+priprintf("The second value of height is %d\n,"arr[0]);
+return 0;
+}
